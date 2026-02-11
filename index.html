@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites</title>
+
+    <link rel="stylesheet"
+        href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm"
+        crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="#" class="logo"><i class="fas fa-utensils"></i>food</a>
+
+        <div id="menu-bar" class="fas fa-bars"></div>
+
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#speciality">our's special</a>
+            <a href="#popular">popular foods</a>
+            <a href="#gallery">gallery</a>
+            <a href="#review">customer reviews</a>
+            <a href="#order"><button class="btn0">Order Now</button></a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Tasty Bites</h3>
+            <p>
+                Welcome to Tasty Bites, where every meal is a culinary masterpiece delivered straight to your door.
+                Explore a world of flavors with our diverse menu.
+            </p>
+            <a href="#order" class="btn">order now</a>
+        </div>
+
+        <div class="image">
+            <img src="images/home-img.png" alt="">
+        </div>
+    </section>
+
+    <!-- SPECIALITY -->
+    <section class="speciality" id="speciality">
+        <h1 class="heading"> our's <span>special</span> </h1>
+        <!-- content unchanged -->
+    </section>
+
+    <!-- POPULAR -->
+    <section class="popular" id="popular">
+        <h1 class="heading">our <span>popular</span> foods</h1>
+        <!-- content unchanged -->
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+        <h1 class="heading">our food <span>gallery</span></h1>
+        <!-- content unchanged -->
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="review" id="review">
+        <h1 class="heading">our customers <span>reviews</span></h1>
+        <!-- content unchanged -->
+    </section>
+
+    <!-- ✅ ORDER SECTION (CORRECTED & DBMS READY) -->
+    <section class="order" id="order">
+
+        <h1 class="heading"><span>order</span> now</h1>
+
+        <div class="row">
+            <form id="orderForm">
+
+                <div class="inputBox">
+                    <input type="text" name="customer_name" placeholder="Name" required>
+                    <input type="email" name="email" placeholder="E-mail" required>
+                </div>
+
+                <div class="inputBox">
+                    <input type="number" name="phone" placeholder="Phone Number" required>
+
+                    <select name="food_id" required>
+                        <option value="">Select Food Item</option>
+                        <option value="1">Burger</option>
+                        <option value="2">Pizza</option>
+                        <option value="3">Ice Cream</option>
+                        <option value="4">Cold Drink</option>
+                    </select>
+                </div>
+
+                <textarea name="address" placeholder="Address" cols="30" rows="10" required></textarea>
+
+                <button type="submit" class="btn0">Order Now</button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <section class="footer">
+
+        <div class="container">
+            <div class="footer-content">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>Email: vigneshgbecse@gmail.com</li>
+                    <li>Phone: +91 8525822546</li>
+                    <li>Address: Trichy, Tamil Nadu</li>
+                </ul>
+            </div>
+
+            <div class="footer-content">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#speciality">our's special</a></li>
+                    <li><a href="#popular">popular foods</a></li>
+                    <li><a href="#review">customer reviews</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <h1 class="credit">
+            created by <span>Vignesh G</span> | all rights are reserved
+        </h1>
+
+    </section>
+
+    <a href="#home" class="fas fa-angle-up" id="scroll-top"></a>
+
+    <div class="loader-container">
+        <img src="images/loader.gif" alt="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
